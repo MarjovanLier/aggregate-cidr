@@ -72,7 +72,14 @@ Processes ~10,000 CIDRs in under 1 second.
 
 ## License
 
-MIT License - See LICENSE file.
+Licensed under either of
+
+- Apache License, Version 2.0 (`LICENSE-APACHE`)
+- MIT License (`LICENSE-MIT`)
+
+at your option. Unless you state otherwise, any contribution you submit for inclusion in this
+work, as defined in the Apache-2.0 license, is dual licensed as above, without any additional
+terms or conditions.
 
 ## Credits
 
